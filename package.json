@@ -1,0 +1,36 @@
+{
+  "name": "echolearn-quasar",
+  "version": "1.0.0",
+  "description": "EchoLearn - AI-powered adaptive learning platform with accessibility-first design",
+  "main": "prototype/index.html",
+  "scripts": {
+    "start": "npx http-server prototype -p 3000 -o",
+    "dev": "npx live-server prototype --port=3000",
+    "build": "echo 'Static prototype - no build required'",
+    "test": "echo 'Tests not implemented yet'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/VedantMane2006/quasar4-echolearn.git"
+  },
+  "keywords": [
+    "education",
+    "ai",
+    "learning",
+    "accessibility",
+    "adaptive-learning",
+    "edtech",
+    "prototype",
+    "ux-design"
+  ],
+  "author": "EchoLearn Team",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "homepage": "https://vedantmane2006.github.io/quasar4-echolearn"
+}

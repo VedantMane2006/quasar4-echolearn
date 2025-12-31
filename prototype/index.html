@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EchoLearn - AI-Powered Learning Platform</title>
+    <link rel="stylesheet" href="styles/wireframe.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="styles/hifi.css">
+</head>
+
+<body>
+    <div class="prototype-container">
+        <!-- Navigation for prototype -->
+        <nav class="prototype-nav">
+            <h1>EchoLearn Prototype</h1>
+            <div class="nav-toggle">
+                <label>
+                    <input type="radio" name="view" value="wireframe" checked>
+                    Wireframes
+                </label>
+                <label>
+                    <input type="radio" name="view" value="hifi">
+                    High-Fidelity
+                </label>
+            </div>
+        </nav>
+
+        <!-- Screen Navigation -->
+        <div class="screen-nav">
+            <button class="screen-btn active" data-screen="onboarding">Onboarding</button>
+            <button class="screen-btn" data-screen="dashboard">Dashboard</button>
+            <button class="screen-btn" data-screen="lesson">Lesson</button>
+            <button class="screen-btn" data-screen="quiz">Quiz</button>
+            <button class="screen-btn" data-screen="progress">Progress</button>
+            <button class="screen-btn" data-screen="health">Health Focus</button>
+            <button class="screen-btn" data-screen="teacher">Teacher Portal</button>
+        </div>
+
+        <!-- Phone Frame -->
+        <div class="phone-frame">
+            <div class="screen-content" id="screen-content">
+                <!-- Onboarding Screen (Default) -->
+                <div class="screen wireframe" id="onboarding-screen">
+                    <div class="screen-header">
+                        <h2>Welcome to EchoLearn</h2>
+                        <p class="subtitle">Let's personalize your learning experience</p>
+                    </div>
+
+                    <!-- Step 1: Goals -->
+                    <div class="onboarding-step active" id="goals-step">
+                        <div class="step-indicator">
+                            <span class="current">1</span> of 3
+                        </div>
+
+                        <h3>What's your learning goal?</h3>
+                        <div class="goal-options">
+                            <div class="goal-card" data-goal="exam">
+                                <div class="goal-icon">📚</div>
+                                <h4>Exam Preparation</h4>
+                                <p>Focus on specific test requirements</p>
+                            </div>
+                            <div class="goal-card" data-goal="concepts">
+                                <div class="goal-icon">🧠</div>
+                                <h4>Learn New Concepts</h4>
+                                <p>Deep understanding of topics</p>
+                            </div>
+                            <div class="goal-card" data-goal="revision">
+                                <div class="goal-icon">🔄</div>
+                                <h4>Revision & Review</h4>
+                                <p>Strengthen existing knowledge</p>
+                            </div>
+                            <div class="goal-card" data-goal="weak">
+                                <div class="goal-icon">🎯</div>
+                                <h4>Fix Weak Topics</h4>
+                                <p>Targeted improvement areas</p>
+                            </div>
+                        </div>
+                        <button class="continue-btn" disabled>Continue</button>
+                    </div>
+
+                    <!-- Step 2: Learning Style -->
+                    <div class="onboarding-step" id="style-step">
+                        <div class="step-indicator">
+                            <span class="current">2</span> of 3
+                        </div>
+
+                        <h3>How do you learn best?</h3>
+                        <div class="style-options">
+                            <div class="style-card" data-style="video">
+                                <div class="style-icon">🎥</div>
+                                <h4>Video Lessons</h4>
+                                <p>Visual explanations and demonstrations</p>
+                            </div>
+                            <div class="style-card" data-style="text">
+                                <div class="style-icon">📖</div>
+                                <h4>Reading & Text</h4>
+                                <p>Detailed written explanations</p>
+                            </div>
+                            <div class="style-card" data-style="interactive">
+                                <div class="style-icon">🎮</div>
+                                <h4>Interactive Practice</h4>
+                                <p>Hands-on exercises and quizzes</p>
+                            </div>
+                            <div class="style-card" data-style="mixed">
+                                <div class="style-icon">🎭</div>
+                                <h4>Mixed Approach</h4>
+                                <p>Combination of all methods</p>
+                            </div>
+                        </div>
+                        <button class="continue-btn" disabled>Continue</button>
+                    </div>
+
+                    <!-- Step 3: Permissions -->
+                    <div class="onboarding-step" id="permissions-step">
+                        <div class="step-indicator">
+                            <span class="current">3</span> of 3
+                        </div>
+
+                        <h3>Help us help you learn better</h3>
+
+                        <div class="permission-card required">
+                            <div class="permission-header">
+                                <div class="permission-icon">🔔</div>
+                                <h4>Learning Reminders</h4>
+                                <span class="required-badge">Required</span>
+                            </div>
+                            <p>Get notified about study sessions and progress updates</p>
+                            <div class="permission-toggle">
+                                <input type="checkbox" id="notifications" checked disabled>
+                                <label for="notifications"></label>
+                            </div>
+                        </div>
+
+                        <div class="permission-card optional">
+                            <div class="permission-header">
+                                <div class="permission-icon">❤️</div>
+                                <h4>Wellness Tracking</h4>
+                                <span class="optional-badge">Optional</span>
+                            </div>
+                            <p>Monitor stress levels and suggest healthy breaks</p>
+                            <div class="permission-details">
+                                <small>• No personal health data stored</small>
+                                <small>• Only learning session patterns tracked</small>
+                                <small>• Can be disabled anytime</small>
+                            </div>
+                            <div class="permission-toggle">
+                                <input type="checkbox" id="health-tracking">
+                                <label for="health-tracking"></label>
+                            </div>
+                        </div>
+
+                        <button class="start-learning-btn">Start Learning</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Design Notes -->
+        <div class="design-notes">
+            <h3>Design Rationale - Onboarding</h3>
+            <ul>
+                <li><strong>Progressive Disclosure:</strong> 3-step process prevents cognitive overload</li>
+                <li><strong>Visual Goal Cards:</strong> Icons + text accommodate different learning preferences</li>
+                <li><strong>Clear Permissions:</strong> Transparent about data usage, privacy-first approach</li>
+                <li><strong>Accessibility:</strong> Large touch targets (44px min), high contrast text</li>
+                <li><strong>User Agency:</strong> Health tracking clearly optional with detailed explanation</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="scripts/prototype.js"></script>
+</body>
+
+</html>
